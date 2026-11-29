@@ -17,11 +17,11 @@
                 "id": 6981258,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T09:35:10Z",
+                "last_commit": "2026-11-29T16:15:33Z",
                 "open_issues": 88,
                 "owner": "mcallegari",
                 "repo": "qlcplus",
-                "stars": 1596,
+                "stars": 1598,
                 "topics": [
                   "artnet",
                   "c-plus-plus",
@@ -54,8 +54,8 @@
                 "id": 7885934,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T17:24:49Z",
-                "open_issues": 98,
+                "last_commit": "2026-11-29T14:27:13Z",
+                "open_issues": 97,
                 "owner": "xLightsSequencer",
                 "repo": "xLights",
                 "stars": 770,
@@ -92,7 +92,7 @@
                 "open_issues": 51,
                 "owner": "Ardour",
                 "repo": "ardour",
-                "stars": 5465,
+                "stars": 5467,
                 "topics": [
                   "audio",
                   "c-plus-plus",
@@ -167,11 +167,11 @@
             "id": 351085488,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T16:38:19Z",
-            "open_issues": 34,
+            "last_commit": "2026-11-29T16:34:55Z",
+            "open_issues": 32,
             "owner": "cpvalente",
             "repo": "ontime",
-            "stars": 984,
+            "stars": 985,
             "topics": [
               "entertainment",
               "stage",
@@ -318,7 +318,7 @@
                 "open_issues": 16,
                 "owner": "x42",
                 "repo": "meters.lv2",
-                "stars": 227,
+                "stars": 228,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:15.497Z"
@@ -548,7 +548,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:29:56.702Z",
+    "last_updated": "2026-11-29T18:54:07.404Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of audiovisual projects",
