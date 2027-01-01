@@ -36,8 +36,8 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 
 ### Lighting Software
 
-* [QLC+](https://www.qlcplus.org/) - QLC+ is a free and cross-platform software to control DMX or analog lighting systems like moving heads, dimmers, scanners etc. [Source Code](https://github.com/mcallegari/qlcplus) ⭐ 1,600 | 🐛 86 | 🌐 C++ | 📅 2026-12-01 `✓ open-source`.
-* [xLights](https://xlights.org/) - Meant for home Christmas light shows but is a great way to sync lights to music on a budget. [Source Code](https://github.com/smeighan/xLights) ⭐ 770 | 🐛 103 | 🌐 C++ | 📅 2026-12-02 `✓ open-source`.
+* [QLC+](https://www.qlcplus.org/) - QLC+ is a free and cross-platform software to control DMX or analog lighting systems like moving heads, dimmers, scanners etc. [Source Code](https://github.com/mcallegari/qlcplus) ⭐ 1,627 | 🐛 96 | 🌐 C++ | 📅 2027-01-01 `✓ open-source`.
+* [xLights](https://xlights.org/) - Meant for home Christmas light shows but is a great way to sync lights to music on a budget. [Source Code](https://github.com/smeighan/xLights) ⭐ 783 | 🐛 136 | 🌐 C++ | 📅 2027-01-01 `✓ open-source`.
 * [Avolites Titan](https://www.avolites.com/software/downloads/titan-pc-suite) - PC version of the Titan software which runs on the Avolites desk. Free to use until version 11.4 although it spits out random data once in a while. Requires a dongle from version 12. `⚠ not free`.
 * [Chamsys MagicQ](https://chamsyslighting.com/) - MagiQ is a professional lighting software providing up to 64 Artnet universes for free. It includes powerful features like 2D/3D pixel mapping, effect generator, media server and visualizer.
 * [Daslight](https://www.daslight.com/) - DMX lighting software for PC and Mac.
@@ -63,8 +63,8 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 
 ### Audio Software
 
-* [Ardour](https://ardour.org/) - A full realtime audio recording and editing suite. [Source Code](https://github.com/Ardour/ardour) ⭐ 5,480 | 🐛 50 | 🌐 C++ | 📅 2026-12-02 `✓ open-source`.
-* [Linux Show Player](https://www.linux-show-player.org/) - Free cue player designed for stage productions. [Source Code](https://github.com/FrancescoCeruti/linux-show-player) ⭐ 315 | 🐛 90 | 🌐 Python | 📅 2026-10-24 `✓ open-source`.
+* [Ardour](https://ardour.org/) - A full realtime audio recording and editing suite. [Source Code](https://github.com/Ardour/ardour) ⭐ 5,577 | 🐛 55 | 🌐 C++ | 📅 2027-01-01 `✓ open-source`.
+* [Linux Show Player](https://www.linux-show-player.org/) - Free cue player designed for stage productions. [Source Code](https://github.com/FrancescoCeruti/linux-show-player) ⭐ 317 | 🐛 93 | 🌐 Python | 📅 2027-01-01 `✓ open-source`.
 * [Audacity](https://www.audacityteam.org/) - Audio file editor and analysis tool, great for cropping down sound effects and music tracks. `✓ open-source`.
 * [da-Share MultiPlay](https://www.da-share.com/software/multiplay/) - MultiPlay is a Windows based program designed to play audio cues for theatre or corporate use. It is free to use.
 * [QLab](https://qlab.app/) - QLab is sound, video, and lighting control for macOS. `⚠ freemium`.
@@ -80,13 +80,13 @@ Want to add something? Just make a pull request, but be sure to follow the [cont
 
 **[`^        back to top        ^`](#Contents)**
 
-See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readme) ⭐ 1,805 | 🐛 30 | 📅 2026-09-30.
+See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readme) ⭐ 1,822 | 🐛 52 | 📅 2026-09-30.
 
 ## Tools
 
 **[`^        back to top        ^`](#Contents)**
 
-* [Ontime](https://github.com/cpvalente/ontime) ⭐ 986 | 🐛 31 | 🌐 TypeScript | 📅 2026-12-02 - Browser-based application that manages event rundowns, scheduling, and cueing. Plan, track your schedule, manage automation and cross-department show information in one place. `✓ open-source`.
+* [Ontime](https://github.com/cpvalente/ontime) ⭐ 997 | 🐛 26 | 🌐 TypeScript | 📅 2027-01-01 - Browser-based application that manages event rundowns, scheduling, and cueing. Plan, track your schedule, manage automation and cross-department show information in one place. `✓ open-source`.
 * [Livescript](https://github.com/Netlob/livescript) ⚠️ Archived - Insert a musical/theatre-script from Google Docs and use this for a live "autocue" and scroller with everyone on the site. `✓ open-source`.
 * [Remove Audio](https://remove-audio.com) — Free, browser-based audio remover for video files. Uses WebAssembly for local processing, no uploads needed. Supports batch mode for up to 20 clips.
 * [RunCue](https://runcue.fly.dev/) - `⚠ not free` Browser-based timer for webinar producers with separate control, speaker, and audience links plus private cues.
@@ -101,7 +101,7 @@ See [ebu/awesome-broadcasting](https://github.com/ebu/awesome-broadcasting#readm
 
 Timecode is a sequence of numeric codes generated at regular intervals by a timing synchronization system. Timecode is used in video production, show control and other applications which require temporal coordination or logging of recording or actions.
 
-* [Timecode](https://github.com/MrExplode/Timecode) ⭐ 65 | 🐛 6 | 🌐 Java | 📅 2026-12-02 - ArtNet and LTC timecode generator, made with Java. `✓ open-source`.
+* [Timecode](https://github.com/MrExplode/Timecode) ⭐ 65 | 🐛 5 | 🌐 Java | 📅 2027-01-01 - ArtNet and LTC timecode generator, made with Java. `✓ open-source`.
 * [M2Q](https://github.com/lorenzofattori/M2Q) ⭐ 16 | 🐛 9 | 🌐 Python | 📅 2021-07-17 - Python application capable to trigger Chamsys Consoles/Software via MIDI for advanced synchronized shows. `✓ open-source`.
 * [TCgenerator](https://github.com/dimitriCGNL/TCGenerator) ⭐ 4 | 🐛 0 | 🌐 Tcl | 📅 2020-04-19 - Reaper time marker to GrandMA2 TC Generator. `✓ open-source`.
 * [Time MIDI sender](https://github.com/TheGreyDiamond/Time-MIDI-sender) ⭐ 2 | 🐛 0 | 🌐 Python | 📅 2022-12-15 - A free tool for sending time data to DasLight (via MIDI). `✓ open-source`.
@@ -110,7 +110,7 @@ Timecode is a sequence of numeric codes generated at regular intervals by a timi
 
 ### Monitoring
 
-* [meters.lv2](https://github.com/x42/meters.lv2) ⭐ 227 | 🐛 16 | 🌐 C | 📅 2026-09-07 - meters.lv2 is a collection of audio-level meters with GUI in LV2 plugin format. `✓ open-source`.
+* [meters.lv2](https://github.com/x42/meters.lv2) ⭐ 229 | 🐛 16 | 🌐 C | 📅 2026-09-07 - meters.lv2 is a collection of audio-level meters with GUI in LV2 plugin format. `✓ open-source`.
 * [AES67 WebMeter](https://github.com/zjstraus/AES67-WebMeter) ⭐ 12 | 🐛 0 | 🌐 Go | 📅 2020-02-17 - Server that receives an AES67 audio stream and presents a webpage with meters. `✓ open-source`.
 * [Open Sound Meter](https://opensoundmeter.com/) - Clean, open-source sound meter. Supports RTA, magnitude, phase and impulse response, coherence, group delay and more. `✓ open-source`.
 
@@ -118,12 +118,12 @@ Timecode is a sequence of numeric codes generated at regular intervals by a timi
 
 **[`^        back to top        ^`](#Contents)**
 
-* [Open Lighting Architecture](https://www.openlighting.org/ola/) - A framework for lighting control information. Supports a range of protocols and over a dozen of USB devices. [Source Code](https://github.com/OpenLightingProject/ola) ⭐ 773 | 🐛 384 | 🌐 C++ | 📅 2026-10-14
+* [Open Lighting Architecture](https://www.openlighting.org/ola/) - A framework for lighting control information. Supports a range of protocols and over a dozen of USB devices. [Source Code](https://github.com/OpenLightingProject/ola) ⭐ 776 | 🐛 384 | 🌐 C++ | 📅 2026-10-14
 * [node-dmx](https://github.com/node-dmx/dmx) ⭐ 323 | 🐛 19 | 🌐 JavaScript | 📅 2026-05-28 - DMX controller library for Node.js. `nodejs` `✓ open-source`.
 
 ### ArtNet Libraries
 
-* [artnet](https://github.com/hobbyquaker/artnet) ⭐ 125 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-22 - Node.js module that can be used to send ArtDMX packages to an Art-Net node. `nodejs`.
+* [artnet](https://github.com/hobbyquaker/artnet) ⭐ 126 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-22 - Node.js module that can be used to send ArtDMX packages to an Art-Net node. `nodejs`.
 * [artnet4j](https://github.com/cansik/artnet4j) ⭐ 113 | 🐛 12 | 🌐 Java | 📅 2025-04-24 - Art-Net library for Java and Processing. `java`.
 
 ## Hardware
@@ -154,7 +154,7 @@ See [HARDWARE.md](./HARDWARE.md).
 * [ESTA Technical Standards Program](https://tsp.esta.org/tsp/documents/published_docs.php) - Collection of technical standards in the entertainment technology industry.
 * [Geezers of Gear](https://geezersofgear.libsyn.com/) - Entertainment Production Industry veteran talking about pro-audio, lighting, staging, video + the people and companies who work in this great industry.
 * [@limelightwired](https://www.instagram.com/limelightwired/) - Lighting production community on Instagram.
-* [awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio) ⭐ 1,808 | 🐛 5 | 🌐 Makefile | 📅 2026-11-29 - A Awesome list with all things Linux audio.
+* [awesome-linuxaudio](https://github.com/nodiscc/awesome-linuxaudio) ⭐ 1,815 | 🐛 6 | 🌐 Makefile | 📅 2026-11-29 - A Awesome list with all things Linux audio.
 * [QLab Cookbook](https://qlab.app/cookbook/) - The cookbook is a collection of projects, examples, and experiments using a broad range of QLab programming techniques including AppleScript, OSC, external control using QLab Remote, third-party MIDI and OSC controllers, and other software.
 * [/r/lightingdesign](https://reddit.com/r/lightingdesign/) - The Reddit community for lighting designers worldwide.
 * [/r/techtheatre](https://reddit.com/r/techtheatre/) - The reddit community for all production designers and technicians!
@@ -176,11 +176,11 @@ See [HARDWARE.md](./HARDWARE.md).
 
 **[`^        back to top        ^`](#Contents)**
 
-* [MIDI Monster](https://github.com/cbdevnet/midimonster/) ⭐ 610 | 🐛 52 | 🌐 C | 📅 2024-06-24 - MIDIMonster is a universal control and translation tool. It can translate between many different protocols such as MIDI, Artnet, sACN and OSC. `✓ open-source`.
+* [MIDI Monster](https://github.com/cbdevnet/midimonster/) ⭐ 611 | 🐛 52 | 🌐 C | 📅 2024-06-24 - MIDIMonster is a universal control and translation tool. It can translate between many different protocols such as MIDI, Artnet, sACN and OSC. `✓ open-source`.
 * [Blender ArtNet](https://github.com/BryanCrotaz/blender-artnet) ⭐ 42 | 🐛 8 | 🌐 Python | 📅 2023-03-31 - Blender script to push ArtNet data to Evee lights. Runs at 30fps with Evee rendering in the viewport. `✓ open-source`.
 * [Linux](https://en.wikipedia.org/wiki/Linux) - A free operating system that can run on pretty much every kind of computer and is great for breathing new life into old computers that aren't supported by the newer Windows editions. There's tons of different distributions to choose from,. The most common one for general computer stuff is [Ubuntu](https://ubuntu.com/). `✓ open-source`.
 * [UsedLighting](https://www.usedlighting.com/) - Marketplace for buying/selling used lighting hardware.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
